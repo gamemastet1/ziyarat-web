@@ -1,0 +1,122 @@
+{
+    "1": {
+        "key": "site_title",
+        "value": "دفتر زیارتی نور",
+        "id": 1,
+        "created_at": "2026-01-06 10:44:07"
+    },
+    "2": {
+        "key": "site_description",
+        "value": "دفتر زیارتی نور - خدمات زیارتی به اماکن مقدس",
+        "id": 2,
+        "created_at": "2026-01-06 10:44:07"
+    },
+    "3": {
+        "key": "site_keywords",
+        "value": "زیارت, مشهد, کربلا, نجف, شام, تور زیارتی",
+        "id": 3,
+        "created_at": "2026-01-06 10:44:07"
+    },
+    "4": {
+        "key": "site_logo",
+        "value": "",
+        "id": 4,
+        "created_at": "2026-01-06 10:44:07"
+    },
+    "5": {
+        "key": "contact_phone",
+        "value": "021-12345678",
+        "id": 5,
+        "created_at": "2026-01-06 10:44:07"
+    },
+    "6": {
+        "key": "contact_email",
+        "value": "info@ziyarat-noor.ir",
+        "id": 6,
+        "created_at": "2026-01-06 10:44:07"
+    },
+    "7": {
+        "key": "contact_address",
+        "value": "تهران، خیابان ولیعصر، پلاک ۱۲۳",
+        "id": 7,
+        "created_at": "2026-01-06 10:44:07"
+    },
+    "8": {
+        "key": "facebook_url",
+        "value": "",
+        "id": 8,
+        "created_at": "2026-01-06 10:44:07"
+    },
+    "9": {
+        "key": "instagram_url",
+        "value": "",
+        "id": 9,
+        "created_at": "2026-01-06 10:44:07"
+    },
+    "10": {
+        "key": "telegram_url",
+        "value": "",
+        "id": 10,
+        "created_at": "2026-01-06 10:44:07"
+    },
+    "11": {
+        "key": "whatsapp_number",
+        "value": "",
+        "id": 11,
+        "created_at": "2026-01-06 10:44:07"
+    },
+    "12": {
+        "key": "about_us",
+        "value": "دفتر زیارتی نور با سال‌ها تجربه در برگزاری تورهای زیارتی...",
+        "id": 12,
+        "created_at": "2026-01-06 10:44:07"
+    },
+    "13": {
+        "key": "terms_conditions",
+        "value": "شرایط و ضوابط استفاده از خدمات...",
+        "id": 13,
+        "created_at": "2026-01-06 10:44:07"
+    },
+    "14": {
+        "key": "privacy_policy",
+        "value": "سیاست حفظ حریم خصوصی...",
+        "id": 14,
+        "created_at": "2026-01-06 10:44:07"
+    },
+    "15": {
+        "key": "copyright_text",
+        "value": "کلیه حقوق محفوظ است © 2026",
+        "id": 15,
+        "created_at": "2026-01-06 10:44:07"
+    },
+    "16": {
+        "key": "maintenance_mode",
+        "value": "0",
+        "id": 16,
+        "created_at": "2026-01-06 10:44:07"
+    },
+    "17": {
+        "key": "currency",
+        "value": "تومان",
+        "id": 17,
+        "created_at": "2026-01-06 10:44:07"
+    },
+    "18": {
+        "key": "timezone",
+        "value": "Asia\/Tehran",
+        "id": 18,
+        "created_at": "2026-01-06 10:44:07"
+    },
+    "19": {
+        "key": "date_format",
+        "value": "Y\/m\/d",
+        "id": 19,
+        "created_at": "2026-01-06 10:44:07"
+    },
+    "20": {
+        "key": "items_per_page",
+        "value": "10",
+        "id": 20,
+        "created_at": "2026-01-06 10:44:07"
+    }
+}

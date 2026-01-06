@@ -1,0 +1,344 @@
+/* print.css - استایل‌های مخصوص چاپ */
+
+@media print {
+    /* مخفی کردن عناصر غیرضروری */
+    .no-print,
+    .navbar,
+    .footer,
+    .btn,
+    .action-buttons,
+    .sidebar-toggle,
+    .admin-sidebar,
+    .filter-bar,
+    .table-actions,
+    .modal,
+    .notification-container,
+    .social-links,
+    .breadcrumb,
+    .pagination,
+    .tabs-header,
+    .mobile-menu-toggle {
+        display: none !important;
+    }
+    
+    /* تنظیمات پایه */
+    body {
+        font-size: 12pt !important;
+        line-height: 1.4 !important;
+        color: #000 !important;
+        background: white !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+    
+    .container {
+        width: 100% !important;
+        max-width: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+    
+    /* تایپوگرافی چاپ */
+    h1, h2, h3, h4, h5, h6 {
+        color: #000 !important;
+        page-break-after: avoid;
+        page-break-inside: avoid;
+    }
+    
+    h1 { font-size: 18pt !important; }
+    h2 { font-size: 16pt !important; }
+    h3 { font-size: 14pt !important; }
+    h4 { font-size: 12pt !important; }
+    
+    p, li {
+        font-size: 11pt !important;
+    }
+    
+    a {
+        color: #000 !important;
+        text-decoration: none !important;
+    }
+    
+    a[href]:after {
+        content: " (" attr(href) ")";
+        font-size: 90%;
+        color: #666;
+    }
+    
+    a[href^="#"]:after,
+    a[href^="javascript:"]:after {
+        content: "";
+    }
+    
+    /* کارت‌ها و باکس‌ها */
+    .card,
+    .table-container,
+    .form-container,
+    .stat-card,
+    .chart-card {
+        border: 1px solid #000 !important;
+        box-shadow: none !important;
+        background: white !important;
+        page-break-inside: avoid;
+        margin-bottom: 20pt !important;
+        break-inside: avoid;
+    }
+    
+    .card-header {
+        background-color: #f0f0f0 !important;
+        color: #000 !important;
+        border-bottom: 1px solid #000 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+    
+    /* جداول */
+    .table {
+        width: 100% !important;
+        border-collapse: collapse !important;
+        font-size: 10pt !important;
+        page-break-inside: avoid;
+    }
+    
+    .table th,
+    .table td {
+        border: 1px solid #000 !important;
+        padding: 6pt 4pt !important;
+        text-align: right !important;
+    }
+    
+    .table th {
+        background-color: #f0f0f0 !important;
+        color: #000 !important;
+        font-weight: bold !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+    
+    .table-striped tbody tr:nth-child(odd) {
+        background-color: #f9f9f9 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+    
+    /* فرم‌ها */
+    .form-control {
+        border: 1px solid #000 !important;
+        background: white !important;
+        color: #000 !important;
+    }
+    
+    /* نمودارها */
+    .chart-container {
+        page-break-inside: avoid;
+    }
+    
+    canvas {
+        max-width: 100% !important;
+        height: auto !important;
+    }
+    
+    /* تصاویر */
+    img {
+        max-width: 100% !important;
+        height: auto !important;
+        page-break-inside: avoid;
+    }
+    
+    /* لیست‌ها */
+    ul, ol {
+        page-break-inside: avoid;
+    }
+    
+    /* جلوگیری از شکستن عناصر مهم */
+    .dont-break {
+        page-break-inside: avoid;
+    }
+    
+    /* فوتر و هدر چاپ */
+    @page {
+        margin: 2cm;
+        @bottom-right {
+            content: "صفحه " counter(page) " از " counter(pages);
+            font-size: 9pt;
+            color: #666;
+        }
+    }
+    
+    @page :first {
+        margin-top: 3cm;
+        @top-center {
+            content: "<?php echo $settings_array['site_title'] ?? SITE_NAME; ?>";
+            font-size: 14pt;
+            font-weight: bold;
+            color: #000;
+        }
+    }
+    
+    /* کپی‌رایت */
+    .print-copyright {
+        font-size: 9pt;
+        color: #666;
+        text-align: center;
+        margin-top: 20pt;
+        border-top: 1px solid #000;
+        padding-top: 10pt;
+    }
+    
+    /* کد QR (اگر نیاز بود) */
+    .print-qr {
+        width: 50pt;
+        height: 50pt;
+        float: left;
+        margin: 0 10pt 10pt 0;
+    }
+    
+    /* واترمارک */
+    body:after {
+        content: "<?php echo $settings_array['site_title'] ?? SITE_NAME; ?>";
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%) rotate(-45deg);
+        font-size: 60pt;
+        color: rgba(0,0,0,0.1);
+        z-index: -1;
+        pointer-events: none;
+    }
+    
+    /* تنظیمات صفحه */
+    @page {
+        size: A4;
+        margin: 2cm;
+    }
+    
+    @page portrait {
+        size: portrait;
+    }
+    
+    @page landscape {
+        size: landscape;
+    }
+    
+    /* شکستن صفحات */
+    h1, h2, h3, h4 {
+        page-break-after: avoid;
+    }
+    
+    p {
+        page-break-inside: avoid;
+        orphans: 3;
+        widows: 3;
+    }
+    
+    /* لینک‌های داخلی */
+    a {
+        page-break-inside: avoid;
+    }
+    
+    /* آدرس URL در پرینت */
+    .print-url {
+        font-size: 9pt;
+        color: #666;
+        margin-bottom: 10pt;
+    }
+    
+    /* تاریخ و زمان چاپ */
+    .print-date {
+        font-size: 9pt;
+        color: #666;
+        text-align: left;
+        float: left;
+    }
+    
+    /* لوگوی چاپ */
+    .print-logo {
+        max-width: 100pt;
+        height: auto;
+        margin-bottom: 10pt;
+    }
+    
+    /* فاصله‌ها در چاپ */
+    .mt-print-1 { margin-top: 5pt !important; }
+    .mt-print-2 { margin-top: 10pt !important; }
+    .mt-print-3 { margin-top: 15pt !important; }
+    .mt-print-4 { margin-top: 20pt !important; }
+    .mt-print-5 { margin-top: 25pt !important; }
+    
+    .mb-print-1 { margin-bottom: 5pt !important; }
+    .mb-print-2 { margin-bottom: 10pt !important; }
+    .mb-print-3 { margin-bottom: 15pt !important; }
+    .mb-print-4 { margin-bottom: 20pt !important; }
+    .mb-print-5 { margin-bottom: 25pt !important; }
+    
+    /* مخفی کردن تصاویر پس‌زمینه */
+    .hero-section,
+    .cta-section,
+    .feature-icon {
+        background-image: none !important;
+        background-color: white !important;
+        color: #000 !important;
+    }
+    
+    .hero-section h1,
+    .cta-section h2 {
+        color: #000 !important;
+    }
+    
+    /* رنگ‌های چاپ دوستانه */
+    .text-primary { color: #000 !important; }
+    .text-success { color: #000 !important; }
+    .text-danger { color: #000 !important; }
+    .text-warning { color: #000 !important; }
+    
+    .bg-primary,
+    .bg-success,
+    .bg-danger,
+    .bg-warning {
+        background-color: #f0f0f0 !important;
+        color: #000 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+    
+    /* بدج‌ها در چاپ */
+    .badge {
+        border: 1px solid #000 !important;
+        background-color: white !important;
+        color: #000 !important;
+        padding: 2pt 4pt !important;
+        font-size: 9pt !important;
+    }
+    
+    /* چک‌باکس و رادیو در چاپ */
+    input[type="checkbox"],
+    input[type="radio"] {
+        border: 1px solid #000 !important;
+    }
+    
+    /* مخفی کردن ویدیو و صدا */
+    video,
+    audio,
+    iframe,
+    embed,
+    object {
+        display: none !important;
+    }
+    
+    /* صفحه اول متفاوت */
+    .first-page {
+        page-break-before: always;
+    }
+    
+    /* شماره صفحات */
+    .page-number:after {
+        content: "صفحه " counter(page);
+    }
+    
+    /* مخفی کردن کامنت‌ها */
+    .comment,
+    .note,
+    .tooltip {
+        display: none !important;
+    }
+}

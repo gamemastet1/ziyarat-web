@@ -1,0 +1,506 @@
+/* responsive.css - استایل‌های واکنش‌گرا */
+
+/* تبلت (768px به پایین) */
+@media (max-width: 768px) {
+    /* تایپوگرافی */
+    h1 { font-size: 2rem; }
+    h2 { font-size: 1.75rem; }
+    h3 { font-size: 1.5rem; }
+    h4 { font-size: 1.25rem; }
+    
+    /* هیرو سکشن */
+    .hero-section {
+        padding: 80px 0;
+        text-align: center;
+    }
+    
+    .hero-section h1 {
+        font-size: 2.5rem;
+    }
+    
+    /* ناوبری */
+    .navbar {
+        padding: 0.75rem 0;
+    }
+    
+    .navbar-collapse {
+        background: white;
+        padding: 1rem;
+        border-radius: 10px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        margin-top: 1rem;
+    }
+    
+    /* کارت‌ها */
+    .card {
+        margin-bottom: 1.5rem;
+    }
+    
+    /* فرم‌ها */
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+    
+    /* جدول‌ها */
+    .table-responsive {
+        margin-bottom: 1rem;
+    }
+    
+    .table-responsive table {
+        font-size: 0.9rem;
+    }
+    
+    /* فوتر */
+    .footer {
+        text-align: center;
+    }
+    
+    .footer .col-lg-4 {
+        margin-bottom: 2rem;
+    }
+    
+    .footer .col-lg-4:last-child {
+        margin-bottom: 0;
+    }
+    
+    /* گالری */
+    .gallery {
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    }
+    
+    /* آمار */
+    .stat-box {
+        margin-bottom: 2rem;
+    }
+    
+    .stat-box:last-child {
+        margin-bottom: 0;
+    }
+    
+    /* تستیمونیل */
+    .testimonial-author {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .testimonial-avatar {
+        margin: 0 0 1rem 0;
+    }
+    
+    /* تب‌ها */
+    .tabs-header {
+        flex-wrap: wrap;
+    }
+    
+    .tab-button {
+        flex: 1 0 auto;
+        padding: 0.75rem 1rem;
+        font-size: 0.9rem;
+    }
+    
+    /* مودال */
+    .modal-content {
+        margin: 10% auto;
+        width: 95%;
+    }
+    
+    /* داشبورد */
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* موبایل (576px به پایین) */
+@media (max-width: 576px) {
+    /* تایپوگرافی */
+    h1 { font-size: 1.75rem; }
+    h2 { font-size: 1.5rem; }
+    h3 { font-size: 1.25rem; }
+    
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+    
+    /* کانتینر */
+    .container {
+        padding-right: 1rem;
+        padding-left: 1rem;
+    }
+    
+    /* دکمه‌ها */
+    .btn {
+        padding: 0.625rem 1.25rem;
+        font-size: 0.9rem;
+    }
+    
+    /* کارت‌ها */
+    .card-body {
+        padding: 1.25rem;
+    }
+    
+    /* فرم‌ها */
+    .form-container {
+        padding: 1.5rem;
+    }
+    
+    /* جداول */
+    .data-table th,
+    .data-table td {
+        padding: 0.75rem 0.5rem;
+        font-size: 0.85rem;
+    }
+    
+    /* آکاردئون */
+    .accordion-button {
+        padding: 1rem;
+        font-size: 0.9rem;
+    }
+    
+    /* پاگینیشن */
+    .pagination {
+        flex-wrap: wrap;
+    }
+    
+    .page-item {
+        margin-bottom: 0.5rem;
+    }
+    
+    /* ناوبری موبایل */
+    .mobile-menu {
+        width: 85%;
+    }
+    
+    /* نوتیفیکیشن */
+    .notification-container {
+        left: 10px;
+        right: 10px;
+    }
+    
+    /* لودینگ */
+    .loading-spinner {
+        width: 40px;
+        height: 40px;
+    }
+    
+    /* بُردکرامب */
+    .breadcrumb {
+        font-size: 0.85rem;
+    }
+    
+    /* سوئیچ */
+    .switch {
+        width: 50px;
+        height: 28px;
+    }
+    
+    .slider:before {
+        width: 20px;
+        height: 20px;
+        left: 4px;
+        bottom: 4px;
+    }
+    
+    input:checked + .slider:before {
+        transform: translateX(22px);
+    }
+}
+
+/* موبایل کوچک (375px به پایین) */
+@media (max-width: 375px) {
+    /* تایپوگرافی */
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.25rem; }
+    
+    .hero-section h1 {
+        font-size: 1.75rem;
+    }
+    
+    /* کارت‌ها */
+    .card-body {
+        padding: 1rem;
+    }
+    
+    /* فرم‌ها */
+    .form-container {
+        padding: 1rem;
+    }
+    
+    /* جداول */
+    .table-responsive {
+        font-size: 0.8rem;
+    }
+    
+    /* دکمه‌های عملیات */
+    .action-buttons {
+        flex-direction: column;
+        gap: 0.25rem;
+    }
+    
+    .btn-action {
+        width: 32px;
+        height: 32px;
+        font-size: 0.8rem;
+    }
+    
+    /* تب‌ها */
+    .tab-button {
+        padding: 0.5rem;
+        font-size: 0.8rem;
+    }
+    
+    /* مودال */
+    .modal-dialog {
+        padding: 0.5rem;
+    }
+    
+    .modal-body {
+        padding: 1rem;
+    }
+    
+    /* گالری */
+    .gallery {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .gallery-item img {
+        height: 150px;
+    }
+}
+
+/* پرینتر */
+@media print {
+    .no-print {
+        display: none !important;
+    }
+    
+    .navbar,
+    .footer,
+    .btn,
+    .action-buttons {
+        display: none !important;
+    }
+    
+    body {
+        font-size: 12pt;
+        line-height: 1.4;
+    }
+    
+    .container {
+        width: 100%;
+        max-width: none;
+        padding: 0;
+    }
+    
+    a {
+        color: #000 !important;
+        text-decoration: none !important;
+    }
+    
+    .card {
+        border: 1px solid #000 !important;
+        box-shadow: none !important;
+        break-inside: avoid;
+    }
+    
+    .table {
+        font-size: 10pt;
+    }
+    
+    .table th {
+        background-color: #f0f0f0 !important;
+        color: #000 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+    
+    h1, h2, h3, h4, h5, h6 {
+        color: #000 !important;
+    }
+    
+    /* جلوگیری از شکستن عناصر مهم */
+    .dont-break {
+        page-break-inside: avoid;
+    }
+    
+    /* فوتر چاپ */
+    @page {
+        margin: 2cm;
+    }
+    
+    @page :first {
+        margin-top: 3cm;
+    }
+}
+
+/* لنداسکیپ موبایل */
+@media (max-height: 500px) and (orientation: landscape) {
+    .hero-section {
+        padding: 60px 0;
+        min-height: auto;
+    }
+    
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+    
+    .modal-dialog {
+        max-height: 80vh;
+    }
+    
+    .admin-sidebar {
+        overflow-y: auto;
+    }
+}
+
+/* تبلت بزرگ و دسکتاپ کوچک (992px تا 1200px) */
+@media (min-width: 992px) and (max-width: 1200px) {
+    .admin-sidebar {
+        width: 220px;
+    }
+    
+    .admin-content {
+        margin-right: 220px;
+    }
+    
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .gallery {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* مینی‌مم عرض */
+@media (max-width: 320px) {
+    body {
+        font-size: 14px;
+    }
+    
+    .container {
+        padding-right: 0.75rem;
+        padding-left: 0.75rem;
+    }
+    
+    .btn {
+        padding: 0.5rem 1rem;
+        font-size: 0.85rem;
+    }
+    
+    .form-control {
+        padding: 0.625rem 0.875rem;
+        font-size: 0.9rem;
+    }
+    
+    .modal-dialog {
+        width: 98%;
+        padding: 0.25rem;
+    }
+}
+
+/* های ریزولوشن و رتینا */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    /* برای تصاویر با کیفیت بالا */
+    .hero-section {
+        background-image: url('../images/hero-bg@2x.jpg');
+    }
+    
+    .cta-section {
+        background-image: url('../images/cta-bg@2x.jpg');
+    }
+}
+
+/* تیره بودن سیستم */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --light-color: #1a1a1a;
+        --dark-color: #f8f9fa;
+        --text-color: #f0f0f0;
+        --text-light: #b0b0b0;
+        --border-color: #444;
+    }
+    
+    body {
+        background-color: #121212;
+        color: var(--text-color);
+    }
+    
+    .card,
+    .form-container,
+    .table-container,
+    .filter-bar {
+        background-color: #2d2d2d;
+        border-color: var(--border-color);
+    }
+    
+    .form-control {
+        background-color: #3d3d3d;
+        border-color: var(--border-color);
+        color: var(--text-color);
+    }
+    
+    .form-control:focus {
+        background-color: #3d3d3d;
+    }
+    
+    .modal-content {
+        background-color: #2d2d2d;
+    }
+    
+    .notification {
+        background-color: #3d3d3d;
+    }
+}
+
+/* کاهش حرکت */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* های کانترست */
+@media (prefers-contrast: high) {
+    :root {
+        --primary-color: #004400;
+        --primary-dark: #002200;
+        --success-color: #006600;
+        --danger-color: #990000;
+        --warning-color: #996600;
+    }
+    
+    .btn-primary,
+    .badge-primary,
+    .navbar-brand {
+        color: white !important;
+    }
+    
+    .form-control {
+        border-width: 2px;
+    }
+}
+
+/* جهت‌های مختلف */
+@media (orientation: portrait) {
+    .hero-section {
+        background-attachment: scroll;
+    }
+    
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (orientation: landscape) {
+    .hero-section {
+        min-height: 80vh;
+        display: flex;
+        align-items: center;
+    }
+}

@@ -1,0 +1,35 @@
+{
+    "1": {
+        "username": "admin",
+        "password": "$2y$10$QlP4IpV5RfvpcoQgJG6NQObJEW4aJx763Sotddg7XdTFqYy9htZdC",
+        "name": "مدیر سیستم",
+        "role": "admin",
+        "email": "admin@ziyarat.com",
+        "id": 1,
+        "created_at": "2026-01-06 09:46:21"
+    },
+    "2": {
+        "name": "محمد صادق محمودی وانقی ",
+        "email": "msmv0011@gmail.com",
+        "phone": "09217867464",
+        "role": "admin",
+        "status": "active",
+        "permissions": "[\"trips_manage\",\"pilgrims_manage\",\"reservations_manage\",\"reports_view\",\"users_view\",\"settings_manage\"]",
+        "updated_at": "2026-01-06 10:40:58",
+        "password": "$2y$10$VAX1gg9XJtvGbcVqpjnKP.w5a92ZQqgbDs7NhymDvXsdHV6YMgyL.",
+        "id": 2,
+        "created_at": "2026-01-06 10:40:59"
+    },
+    "3": {
+        "name": "Mohammad sadegh Mahmoodi vaneghi",
+        "email": "msmv0011@gmail.com",
+        "phone": "0921786746",
+        "role": "admin",
+        "status": "active",
+        "permissions": "[]",
+        "updated_at": "2026-01-06 10:42:32",
+        "password": "$2y$10$pVbkPDVf9vfwxmqlRrg3a.tv\/uU0NCcZmTOSBNn27LWEq\/s5ztrUy",
+        "id": 3,
+        "created_at": "2026-01-06 10:42:32"
+    }
+}
